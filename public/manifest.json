@@ -1,0 +1,10 @@
+{
+  "name": "射龍門機率計算器",
+  "short_name": "射龍門",
+  "description": "即時計算射龍門中門、撞柱、沒中的機率",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#020617",
+  "orientation": "portrait"
+}
